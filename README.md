@@ -10,11 +10,11 @@ This was my final-year project in Agricultural and Environmental Engineering at 
 | --- | --- | --- | --- |
 | <img src="data/sample-images/good-1.jpg" width="180" alt="Good pepper, part green and part orange"> | <img src="data/sample-images/good-3.jpg" width="180" alt="Good green pepper"> | <img src="data/sample-images/bad-1.jpg" width="180" alt="Bad red pepper with dark rot"> | <img src="data/sample-images/bad-3.jpg" width="180" alt="Bad collapsed red pepper"> |
 
-## Watch it in one minute
+## Watch how it works
 
 [<img src="docs/video-preview.jpg" width="720" alt="Still from the video: bad peppers caught out of 21, SVM 1, logistic regression 5, CNN 18">](https://cyber9ja.com.ng/pepper/how-it-works.mp4)
 
-[Play the video](https://cyber9ja.com.ng/pepper/how-it-works.mp4) (61 seconds, no sound). It shows how each model grades a pepper and how many of the bad test peppers it caught. The [Limitations](#limitations) section explains how far to trust the CNN result.
+[Play the video](https://cyber9ja.com.ng/pepper/how-it-works.mp4) (83 seconds, with narration). It shows how each model grades a pepper and how many of the bad test peppers it caught. The [Limitations](#limitations) section explains how far to trust the CNN result.
 
 ## Results
 
