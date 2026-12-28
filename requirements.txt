@@ -1,0 +1,15 @@
+# Notebooks 01, 02 and main.py
+joblib
+matplotlib
+numpy
+opencv-python
+pandas
+scikit-image
+scikit-learn
+seaborn
+tqdm
+
+# Notebook 03 (CNN)
+tensorflow
+
+jupyter
